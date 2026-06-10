@@ -21,7 +21,3 @@ I am an Information Systems student interested in Data Engineering, Backend Deve
 ## Featured Work
 
 Please check my pinned repositories below for selected projects and source code.
-
-## CV
-
-CV is available upon request.
